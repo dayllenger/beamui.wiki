@@ -10,7 +10,7 @@ Selectors follow standard [specificity rules](https://developer.mozilla.org/en-U
 | `T` | `Label` | any widget of class T or its subclass |
 | `A#id` | `#main` | the widget with this unique id |
 | `A.class` | `.alert.warning` | any widget that contains the attribute *with no value* |
-| `A:state` | `Button:pressed` | any widget in a [certain state](https://dayllenger.github.io/beamui/beamui/core/types/State.html) |
+| `A:state` | `Button:pressed` | any widget in a [certain state](https://dayllenger.github.io/beamui/beamui/core/types/StateFlags.html) |
 | `A:not(state)` | `Slider:not(enabled)` | any widget with no such state |
 | `A[attr]` | `[status]` | any widget that has the attribute with or without a value |
 | `A[attr=value]` | `[status="loading"]` | any widget that has the attribute with this value |
@@ -23,6 +23,8 @@ Selectors follow standard [specificity rules](https://developer.mozilla.org/en-U
 | `A > B` | `Button > .icon` | any widget B that is a child of a widget A |
 | `A + B` | `.header + .hide` | any widget B immediately preceded by a sibling widget A |
 | `A ~ B` | `.header ~ Paragraph` | any widget B preceded by a widget A |
+| `:root` |  | root widget of the window |
+| `A:empty` |  | any widget that doesn't have children |
 
 ## Values
 
