@@ -162,6 +162,7 @@ These properties don't support named lines and negative line indices. Shorthands
 | ---- | ----- |
 | mix-blend-mode | - |
 | opacity | - |
+| z-index | integer only, 0 by default |
 
 ### Animations and Transitions
 
