@@ -47,6 +47,11 @@ All properties accept `inherit` and `initial` values.
 
 Properties can [inherit](https://developer.mozilla.org/en-US/docs/Web/CSS/inheritance).
 
+[Custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/--*) are supported with some limitations:
+- no dependent declarations, e.g. no `--xyz: var(--abc)`
+- can set whole value only, e.g. no `border: 1px solid var(--main-color)`
+- no fallback values
+
 *Cursive* properties are non-standard.
 
 ### Box model
