@@ -160,8 +160,10 @@ These properties don't support named lines and negative line indices. Shorthands
 
 | Name | Notes |
 | ---- | ----- |
+| cursor | SDL and Windows support only ~10 cursor types |
 | mix-blend-mode | - |
 | opacity | - |
+| transform | 2D only, single function only, no `matrix` yet |
 | z-index | integer only, 0 by default |
 
 ### Animations and Transitions
